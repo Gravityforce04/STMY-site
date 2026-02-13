@@ -1,26 +1,42 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-superteam-orange: #F97316;
+  --color-superteam-purple: #8B5CF6;
+  --color-superteam-orange: #F97316;
+  --color-superteam-purple: #8B5CF6;
+  --color-superteam-dark: #121623;
 }
 
-@media (prefers-color-scheme: dark) {
+:root {
+  /* Force Dark Mode Defaults */
+  --background: #121623;
+  --foreground: #ffffff;
+}
+
+@media (prefers-color-scheme: light) {
+
+  /* Optional: maintain dark mode even in light scheme, or define light mode if really needed later. 
+     For now, we want "Dark Mode Default" so we keep it same or just don't override.
+     If we strictly want dark mode ONLY, we can just leave the :root above and remove this media query.
+     But to be safe and explicit: */
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  font-family: var(--font-sans);
 }
