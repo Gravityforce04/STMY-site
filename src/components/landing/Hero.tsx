@@ -31,7 +31,7 @@ export function Hero() {
                         Build. Ship. <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-purple-600">Earn.</span>
                     </h1>
 
-                    <p className="text-lg md:text-xl text-gray-300 mb-8 max-w-lg leading-relaxed">
+                    <p className="text-lg md:text-xl text-ink-black-200 mb-8 max-w-lg leading-relaxed">
                         Join the premier community of developers, creatives, and founders shaping the future of Web3 in Malaysia.
                     </p>
 

@@ -10,7 +10,7 @@ export function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
-        <nav className="fixed w-full z-50 bg-[#121623]/80 backdrop-blur-md border-b border-white/10">
+        <nav className="fixed w-full z-50 bg-ink-black-950/80 backdrop-blur-md border-b border-white/10">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center justify-between h-16">
                     <div className="flex-shrink-0">
@@ -50,7 +50,7 @@ export function Navbar() {
                             href="https://t.me/superteammy"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded-full text-sm font-medium transition-all"
+                            className="bg-solana-purple hover:bg-solana-purple/90 text-white px-4 py-2 rounded-full text-sm font-medium transition-all"
                         >
                             Join Community
                         </a>

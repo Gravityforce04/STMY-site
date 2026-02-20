@@ -98,7 +98,7 @@ export function MemberSpotlight() {
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: index * 0.1 }}
                             viewport={{ once: true }}
-                            className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-orange-500/50 transition-colors group relative overflow-hidden"
+                            className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-solana-green/50 transition-colors group relative overflow-hidden"
                         >
                             <div className="absolute top-0 right-0 p-4 opacity-0 group-hover:opacity-100 transition-opacity">
                                 <a

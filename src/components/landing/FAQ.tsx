@@ -34,7 +34,7 @@ export function FAQ() {
 
                 <div className="space-y-4">
                     {FAQS.map((faq, index) => (
-                        <div key={index} className="border border-white/10 rounded-lg overflow-hidden bg-black/40">
+                        <div key={index} className="border border-white/10 rounded-lg overflow-hidden bg-ink-black-900/40">
                             <button
                                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
                                 className="w-full flex items-center justify-between p-6 text-left hover:bg-white/5 transition-colors"
@@ -53,7 +53,7 @@ export function FAQ() {
                                         exit={{ height: 0, opacity: 0 }}
                                         transition={{ duration: 0.3 }}
                                     >
-                                        <div className="p-6 pt-0 text-gray-400 border-t border-white/5">
+                                        <div className="p-6 pt-0 text-ink-black-300 border-t border-white/5">
                                             {faq.answer}
                                         </div>
                                     </motion.div>

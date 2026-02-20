@@ -14,10 +14,10 @@ export function MemberCard({ member }: { member: Member }) {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.9 }}
             transition={{ duration: 0.2 }}
-            className="group relative bg-[#0A0A0A] border border-white/10 rounded-xl overflow-hidden hover:border-orange-500/30 hover:bg-white/[0.02] transition-all"
+            className="group relative bg-ink-black-900 border border-white/10 rounded-xl overflow-hidden hover:border-solana-green/50 hover:bg-white/[0.02] transition-all"
         >
             <div className="p-6 flex flex-col items-center text-center">
-                <div className="relative w-24 h-24 mb-4 rounded-full overflow-hidden border-2 border-white/10 group-hover:border-orange-500/50 transition-colors">
+                <div className="relative w-24 h-24 mb-4 rounded-full overflow-hidden border-2 border-white/10 group-hover:border-solana-green/50 transition-colors">
                     <Image
                         src={member.avatar_url || "/Pic/STMY_LogoOnly.png"}
                         alt={member.name}

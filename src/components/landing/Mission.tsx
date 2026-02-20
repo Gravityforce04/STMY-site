@@ -16,15 +16,15 @@ const pillars = [
         icon: Users,
         title: "Events & Hackathons",
         description: "Participate in local meetups, workshops, and global hackathons to level up your skills.",
-        color: "text-orange-400",
-        bg: "bg-orange-400/10"
+        color: "text-solana-green",
+        bg: "bg-solana-green/10"
     },
     {
         icon: Trophy,
         title: "Grants & Opportunities",
         description: "Access funding, bounties, and jobs. We help you get paid to contribute.",
-        color: "text-purple-400",
-        bg: "bg-purple-400/10"
+        color: "text-solana-purple",
+        bg: "bg-solana-purple/10"
     },
     {
         icon: GraduationCap,

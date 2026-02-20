@@ -27,8 +27,8 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
             default: "bg-white text-black hover:bg-gray-200",
             outline: "border border-input bg-background hover:bg-accent hover:text-accent-foreground border-white/20 text-white hover:bg-white/10",
             ghost: "hover:bg-accent hover:text-accent-foreground text-white hover:bg-white/10",
-            link: "text-primary underline-offset-4 hover:underline text-orange-500",
-            gradient: "bg-gradient-to-r from-orange-500 to-purple-600 text-white hover:opacity-90 border-0"
+            link: "text-primary underline-offset-4 hover:underline text-solana-purple",
+            gradient: "bg-gradient-to-r from-solana-purple to-solana-green text-black hover:opacity-90 border-0"
         }
 
         // Sizes

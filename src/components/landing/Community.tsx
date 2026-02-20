@@ -12,7 +12,7 @@ const TWEET_IDS = [
 export function Community() {
     return (
         <section className="py-24 bg-dots-white/[0.2] relative">
-            <div className="absolute inset-0 bg-black [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
+            <div className="absolute inset-0 bg-ink-black-950 [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
             <div className="container mx-auto px-4 relative z-10">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-5xl font-bold mb-4">Community Love</h2>

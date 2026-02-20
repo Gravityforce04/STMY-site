@@ -80,7 +80,7 @@ export function MembersBrowser() {
                     <input
                         type="text"
                         placeholder="Search by name, role, or company..."
-                        className="w-full bg-black/50 border border-white/10 rounded-lg py-3 pl-10 pr-4 text-white focus:outline-none focus:border-orange-500 transition-colors"
+                        className="w-full bg-black/50 border border-white/10 rounded-lg py-3 pl-10 pr-4 text-white focus:outline-none focus:border-solana-green transition-colors"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
                     />
@@ -95,8 +95,8 @@ export function MembersBrowser() {
                                 key={skill}
                                 onClick={() => toggleSkill(skill)}
                                 className={`px-3 py-1.5 rounded-full text-sm border transition-all ${selectedSkills.includes(skill)
-                                        ? "bg-orange-600 border-orange-600 text-white"
-                                        : "bg-transparent border-white/20 text-gray-400 hover:border-white/50 hover:text-white"
+                                    ? "bg-solana-purple border-solana-purple text-white"
+                                    : "bg-transparent border-white/20 text-gray-400 hover:border-white/50 hover:text-white"
                                     }`}
                             >
                                 {skill}

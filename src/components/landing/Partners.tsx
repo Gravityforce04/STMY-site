@@ -13,7 +13,7 @@ const PARTNERS = [
 
 export function Partners() {
     return (
-        <section className="py-20 border-y border-white/5 bg-black">
+        <section className="py-20 border-y border-white/5 bg-ink-black-950">
             <div className="container mx-auto px-4 text-center">
                 <h2 className="text-xl md:text-2xl font-bold mb-10 text-gray-500 uppercase tracking-widest">
                     Backed By the Best

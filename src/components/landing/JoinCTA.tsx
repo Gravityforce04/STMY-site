@@ -7,7 +7,7 @@ export function JoinCTA() {
     return (
         <section className="py-32 relative overflow-hidden">
             {/* Background */}
-            <div className="absolute inset-0 bg-gradient-to-r from-orange-600/20 to-purple-600/20 z-0" />
+            <div className="absolute inset-0 bg-gradient-to-r from-solana-green/20 to-solana-purple/20 z-0" />
 
             <div className="container mx-auto px-4 relative z-10 text-center">
                 <h2 className="text-4xl md:text-6xl font-bold mb-6">Ready to Build Your Future?</h2>
