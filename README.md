@@ -1,7 +1,17 @@
 
 # Superteam Malaysia Website
 
-The official website for Superteam Malaysia, built with Next.js, Tailwind CSS, and Supabase.
+## Overview & Features
+
+This project serves as the digital HQ for the local Solana ecosystem, built with Next.js, Tailwind CSS, and Supabase.
+
+### Core Pages & Functionality:
+- **Landing Page (Home)**: Highlights the community mission, upcoming and past events, member spotlights, ecosystem partners, and embedded community X (Twitter) interactions.
+- **Members Directory (`/members`)**: A searchable, filterable directory of local community builders detailing their skills, roles, and profiles.
+- **Custom Admin CMS (`/admin`)**: A secure, authenticated Role-Based Access Control (RBAC) dashboard allowing authorized Admins to intuitively manage (add, edit, delete) Members, Events, and Partners directly from the website without database tinkering.
+
+**Live Demo**: [https://stmysite.vercel.app/](https://stmysite.vercel.app/)  
+**Figma Design**: [View on Figma](https://www.figma.com/design/JncBvwDmMsaKHThU1NEkYN/STMY-Website?node-id=0-1&t=IYV0jnUgR2wwv2FU-1)
 
 ## Tech Stack
 - **Framework**: [Next.js 15](https://nextjs.org/)
@@ -40,13 +50,7 @@ The official website for Superteam Malaysia, built with Next.js, Tailwind CSS, a
 The project relies on Supabase for the Members directory.
 Refer to [supabase_setup.md](./supabase_setup.md) for the SQL scripts to create the necessary tables (`members`, `events`, `partners`).
 
-## Current Development Status / To-Do
-The frontend UI, animations, dark mode theme (Ink-Black with Solana Purple & Green accents), and mock data wiring are **complete**.
 
-**Remaining Tasks for Launch:**
-- [ ] **Supabase Execution**: Run the SQL scripts from `supabase_setup.md` in the Supabase Dashboard.
-- [ ] **Data Entry**: Add real community members, events, and partners to the database via the Supabase Table Editor.
-- [ ] **Vercel Deployment**: Push the repository to Vercel and configure the `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` variables.
 
 ## Customization
 - **Colors**: Defined in `globals.css` using custom Tailwind CSS variables.
