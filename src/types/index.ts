@@ -18,3 +18,15 @@ export interface Partner {
     website_url: string;
     category: string;
 }
+
+export interface Event {
+    id: string;
+    title: string;
+    description: string;
+    date: string;
+    location: string;
+    registration_url: string;
+    image_url: string;
+    status: string;
+    category: string;
+}

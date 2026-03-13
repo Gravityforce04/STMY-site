@@ -16,7 +16,7 @@ export function Navbar() {
                     <div className="flex-shrink-0">
                         <Link href="/" className="flex items-center gap-2">
                             <Image
-                                src="/Pic/STMY_LogoOnly.png"
+                                src="/Pic/STMY_logo2.png"
                                 alt="Superteam Malaysia"
                                 width={40}
                                 height={40}

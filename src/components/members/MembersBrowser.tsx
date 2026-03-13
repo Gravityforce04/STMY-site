@@ -11,10 +11,10 @@ import { motion, AnimatePresence } from "framer-motion";
 
 // Mock data for initial dev
 const MOCK_MEMBERS: Member[] = [
-    { id: "1", name: "Alice Dev", role: "Contributor", company: "Superteam", avatar_url: "/Pic/STMY_LogoOnly.png", twitter_handle: "alice", skills: ["Rust", "Solana"], is_featured: true },
-    { id: "2", name: "Bob Design", role: "Designer", company: "Freelance", avatar_url: "/Pic/STMY_LogoOnly.png", twitter_handle: "bob", skills: ["Design", "Figma", "UI/UX"], is_featured: false },
-    { id: "3", name: "Charlie", role: "Frontend Dev", company: "StartUp", avatar_url: "/Pic/STMY_LogoOnly.png", twitter_handle: "charlie", skills: ["React", "Next.js", "Frontend"], is_featured: false },
-    { id: "4", name: "Dave", role: "Smart Contract Eng", company: "Protocol X", avatar_url: "/Pic/STMY_LogoOnly.png", twitter_handle: "dave", skills: ["Rust", "Anchor", "Security"], is_featured: true },
+    { id: "1", name: "Alice Dev", role: "Contributor", company: "Superteam", avatar_url: "/Pic/STMY_logo2.png", twitter_handle: "alice", skills: ["Rust", "Solana"], is_featured: true },
+    { id: "2", name: "Bob Design", role: "Designer", company: "Freelance", avatar_url: "/Pic/STMY_logo2.png", twitter_handle: "bob", skills: ["Design", "Figma", "UI/UX"], is_featured: false },
+    { id: "3", name: "Charlie", role: "Frontend Dev", company: "StartUp", avatar_url: "/Pic/STMY_logo2.png", twitter_handle: "charlie", skills: ["React", "Next.js", "Frontend"], is_featured: false },
+    { id: "4", name: "Dave", role: "Smart Contract Eng", company: "Protocol X", avatar_url: "/Pic/STMY_logo2.png", twitter_handle: "dave", skills: ["Rust", "Anchor", "Security"], is_featured: true },
 ];
 
 const ALL_SKILLS = ["Rust", "Solana", "Frontend", "Design", "Content", "Growth", "Product", "Community", "UI/UX", "Anchor"];

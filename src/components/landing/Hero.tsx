@@ -57,7 +57,7 @@ export function Hero() {
                         <div className="absolute inset-0 bg-gradient-to-tr from-orange-500/20 to-purple-600/20 rounded-full blur-3xl animate-pulse" />
 
                         <Image
-                            src="/Pic/STMY_LogoOnly.png"
+                            src="/Pic/STMY_logo2.png"
                             alt="Superteam Malaysia Community"
                             fill
                             className="object-contain drop-shadow-2xl relative z-10"

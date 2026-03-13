@@ -23,7 +23,7 @@ const UPCOMING_EVENTS = [
         date: "March 22, 2026",
         time: "10:00 AM - 4:00 PM",
         location: "Online",
-        image: "/Pic/STMY_LogoOnly.png",
+        image: "/Pic/STMY_logo2.png",
         link: "https://luma.com/mysuperteam",
         tag: "Workshop"
     }
@@ -112,7 +112,7 @@ export function Events() {
                                     {/* Fallback image if external linking issues */}
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10" />
                                     <Image
-                                        src="/Pic/STMY_LogoOnly.png"
+                                        src="/Pic/STMY_logo2.png"
                                         alt={event.title}
                                         fill
                                         className="object-contain p-8 group-hover:scale-110 transition-transform"

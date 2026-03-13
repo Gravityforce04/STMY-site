@@ -10,7 +10,7 @@ export function Footer() {
                     <div className="col-span-1 md:col-span-1">
                         <Link href="/" className="flex items-center gap-2 mb-4">
                             <Image
-                                src="/Pic/STMY_LogoOnly.png"
+                                src="/Pic/STMY_logo2.png"
                                 alt="Superteam Malaysia"
                                 width={32}
                                 height={32}

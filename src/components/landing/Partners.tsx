@@ -4,11 +4,11 @@
 import Image from "next/image";
 
 const PARTNERS = [
-    { name: "Solana", logo: "/Pic/STMY_LogoOnly.png" }, // Placeholders
-    { name: "Superteam", logo: "/Pic/STMY_LogoOnly.png" },
-    { name: "Jupiter", logo: "/Pic/STMY_LogoOnly.png" },
-    { name: "Wormhole", logo: "/Pic/STMY_LogoOnly.png" },
-    { name: "Pyth", logo: "/Pic/STMY_LogoOnly.png" },
+    { name: "Solana", logo: "/Pic/STMY_logo2.png" }, // Placeholders
+    { name: "Superteam", logo: "/Pic/STMY_logo2.png" },
+    { name: "Jupiter", logo: "/Pic/STMY_logo2.png" },
+    { name: "Wormhole", logo: "/Pic/STMY_logo2.png" },
+    { name: "Pyth", logo: "/Pic/STMY_logo2.png" },
 ];
 
 export function Partners() {

@@ -19,7 +19,7 @@ export function MemberCard({ member }: { member: Member }) {
             <div className="p-6 flex flex-col items-center text-center">
                 <div className="relative w-24 h-24 mb-4 rounded-full overflow-hidden border-2 border-white/10 group-hover:border-solana-green/50 transition-colors">
                     <Image
-                        src={member.avatar_url || "/Pic/STMY_LogoOnly.png"}
+                        src={member.avatar_url || "/Pic/STMY_logo2.png"}
                         alt={member.name}
                         fill
                         className="object-cover"

@@ -40,8 +40,16 @@ The official website for Superteam Malaysia, built with Next.js, Tailwind CSS, a
 The project relies on Supabase for the Members directory.
 Refer to [supabase_setup.md](./supabase_setup.md) for the SQL scripts to create the necessary tables (`members`, `events`, `partners`).
 
+## Current Development Status / To-Do
+The frontend UI, animations, dark mode theme (Ink-Black with Solana Purple & Green accents), and mock data wiring are **complete**.
+
+**Remaining Tasks for Launch:**
+- [ ] **Supabase Execution**: Run the SQL scripts from `supabase_setup.md` in the Supabase Dashboard.
+- [ ] **Data Entry**: Add real community members, events, and partners to the database via the Supabase Table Editor.
+- [ ] **Vercel Deployment**: Push the repository to Vercel and configure the `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` variables.
+
 ## Customization
-- **Colors**: Defined in `tailwind.config.ts` under `theme.extend.colors`.
+- **Colors**: Defined in `globals.css` using custom Tailwind CSS variables.
 - **Assets**: Place images in `public/Pic` or `public/assets`.
 - **Components**: Reusable UI components are in `src/components/ui`.
 

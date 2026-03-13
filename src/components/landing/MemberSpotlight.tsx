@@ -17,7 +17,7 @@ const MOCK_MEMBERS: Member[] = [
         name: "Alice Dev",
         role: "Core Contributor",
         company: "Superteam",
-        avatar_url: "/Pic/STMY_LogoOnly.png",
+        avatar_url: "/Pic/STMY_logo2.png",
         twitter_handle: "alice_builds",
         skills: ["Rust", "Solana"],
         is_featured: true
@@ -27,7 +27,7 @@ const MOCK_MEMBERS: Member[] = [
         name: "Bob Design",
         role: "Product Designer",
         company: "Independent",
-        avatar_url: "/Pic/STMY_LogoOnly.png",
+        avatar_url: "/Pic/STMY_logo2.png",
         twitter_handle: "bob_pixels",
         skills: ["UI/UX", "Figma"],
         is_featured: true
@@ -37,7 +37,7 @@ const MOCK_MEMBERS: Member[] = [
         name: "Charlie Growth",
         role: "Head of Growth",
         company: "Solana Project",
-        avatar_url: "/Pic/STMY_LogoOnly.png",
+        avatar_url: "/Pic/STMY_logo2.png",
         twitter_handle: "charlie_growth",
         skills: ["Marketing", "Community"],
         is_featured: true
@@ -114,7 +114,7 @@ export function MemberSpotlight() {
                             <div className="flex items-center gap-4 mb-6">
                                 <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-white/10">
                                     <Image
-                                        src={member.avatar_url || "/Pic/STMY_LogoOnly.png"}
+                                        src={member.avatar_url || "/Pic/STMY_logo2.png"}
                                         alt={member.name}
                                         fill
                                         className="object-cover"
